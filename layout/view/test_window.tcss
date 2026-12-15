@@ -1,0 +1,129 @@
+$c-bg: #0D1117;
+$c-panel: #161B22;
+$c-panel-hi: #1C2330;
+$c-line: #30363D;
+$c-text: #E6EDF3;
+$c-muted: #8B949E;
+$c-yellow: #E3B341;
+$c-blue: #79C0FF;
+
+Screen {
+    background: $c-bg;
+    color: $c-text;
+}
+
+Header {
+    background: $c-bg;
+    color: $c-yellow;
+    text-style: bold;
+}
+
+Footer {
+    background: $c-bg;
+}
+
+#main-container {
+    height: 1fr;
+    padding: 1 2;
+    layout: vertical;
+}
+
+/* ---------- tool header ---------- */
+
+#tool-header {
+    height: 3;
+    align: left middle;
+    border-bottom: solid $c-line;
+    margin-bottom: 1;
+}
+
+#tool-label {
+    color: $c-bg;
+    background: $c-yellow;
+    text-style: bold;
+    width: 8;
+    content-align: center middle;
+    margin-right: 2;
+}
+
+#current-tool {
+    color: $c-blue;
+    text-style: bold;
+    width: 1fr;
+    content-align: left middle;
+}
+
+/* ---------- search ---------- */
+
+#search-input {
+    height: 3;
+    background: $c-panel;
+    color: $c-text;
+    border: round $c-line;
+}
+
+#search-input:focus {
+    border: round $c-yellow;
+    background: $c-panel-hi;
+}
+
+#search-input > .input--placeholder {
+    color: $c-muted;
+}
+
+#search-input > .input--cursor {
+    background: $c-yellow;
+    color: $c-bg;
+}
+
+#section-title {
+    color: $c-muted;
+    text-style: bold;
+    height: 2;
+    margin-top: 1;
+}
+
+/* ---------- table ---------- */
+
+#command-table {
+    height: 1fr;
+    min-height: 6;
+    border: round $c-line;
+    background: $c-panel;
+    color: $c-blue;
+}
+
+#command-table:focus {
+    border: round $c-yellow;
+}
+
+#command-table > .datatable--header {
+    background: $c-panel-hi;
+    color: $c-blue;
+    text-style: bold;
+}
+
+#command-table > .datatable--cursor {
+    background: $c-yellow;
+    color: $c-bg;
+    text-style: bold;
+}
+
+#command-table > .datatable--even-row {
+    background: #1A2029;
+}
+
+/* ---------- help + preview ---------- */
+
+#help-text {
+    height: 1;
+    color: $c-muted;
+}
+
+#command-preview {
+    height: 8;
+    border: round $c-line;
+    padding: 0 1;
+    background: $c-panel;
+    color: $c-text;
+}
