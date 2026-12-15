@@ -2,6 +2,8 @@
 
 **Craft your command line.** ShellSmith is a terminal UI for ethical hacking and pentesting that saves you from memorizing commands. Press a shortcut in zsh, pick a command, and it lands on your prompt with your current target already filled in.
 
+![ShellSmith demo](docs/demo.gif)
+
 ## Features
 
 - Browse commands per tool (nmap, ffuf, and any tool you add)
