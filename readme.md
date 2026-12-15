@@ -38,7 +38,7 @@ shellsmith/
 ### 1. Get the code
 
 ```bash
-git clone https://github.com/<your-username>/shellsmith.git ~/Desktop/shellsmith
+git clone https://github.com/Attaqr/shellsmith.git ~/Desktop/shellsmith
 cd ~/Desktop/shellsmith
 ```
 
